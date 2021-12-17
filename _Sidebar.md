@@ -1,7 +1,7 @@
 ## Getting Started
 
 * [Introduction](https://github.com/PariseC/osm2rail/wiki/Introdcution)
-* [GMNS Rail Format](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+* [GMNS Rail Format](https://github.com/PariseC/osm2rail/wiki/GMNS-Rail-Format)
     * [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
     * [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
 * [API Reference](http://onevcat.github.io/Kingfisher/)
