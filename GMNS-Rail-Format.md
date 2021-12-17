@@ -42,10 +42,21 @@ To fully utilize open data sources from OSM, OSM2Rail extracts most of fields re
 |  passenger_lines          | str      | Extended |
 |  railway_ctcs             | str      | Extended |
 |  railway_traffic_mode     | str      | Extended |
-|  start_date               | str      | Extended |
+|  start_date               | datetime | Extended |
 |  usage                    | str      | Extended |
 |  voltage                  | float    | Extended |
 |  gauge                    | str      | Extended |
 |  service                  | str      | Extended |
 
+* poi.csv
 
+| Field   | Type | Notes |
+|----|----|----|
+|  name        | str      | GMNS |
+|  poi_id      | int      | GMNS |
+|  osm_way_id  | int      | GMNS |
+|  building    | str      | GMNS |
+|  amenity     | str      | GMNS |
+|  area        | double   | GMNS |
+|  centroid    | Geometry | GMNS |
+|  geometry    | Geometry | GMNS |
