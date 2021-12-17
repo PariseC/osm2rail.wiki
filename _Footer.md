@@ -15,33 +15,37 @@ To fully utilize open data sources from OSM, OSM2Rail extracts most of fields re
 |  y_coord         | double   | GMNS |
 |  osm_node_id     | int      | GMNS |
 |  geometry        | Geometry | GMNS |
-|  railway         | str      | GMNS |
-|  level_crossing  | str      | GMNS |
-|  access          | istr     | GMNS |
-|  description     | str      | GMNS |
+|  railway         | str      | Extended |
+|  level_crossing  | str      | Extended |
+|  access          | str      | Extended |
+|  description     | str      | Extended |
 
 * link.csv
 
 | Field   | Type | Notes |
 |----|----|----|
-|  name            | str      | GMNS |
-|  link_id         | int      | GMNS |
-|  osm_way_id         | double   | GMNS |
-|  from_node_id         | double   | GMNS |
-|  to_node_id     | int      | GMNS |
-|  link_type_name        | Geometry | GMNS |
-|  length         | str      | GMNS |
-|  geometry  | str      | GMNS |
-|  lanes          | istr     | GMNS |
-|  capacity     | str      | GMNS |
-|  free_speed     | str      | GMNS |
-|  electrified     | str      | GMNS |
-|  frequency     | str      | GMNS |
-|  highspeed     | str      | GMNS |
-|  maxspeed_designed     | str      | GMNS |
-|  passenger_lines     | str      | GMNS |
-|  railway_ctcs     | str      | GMNS |
-|  railway_traffic_mode     | str      | GMNS |
-|  railway_traffic_mode     | str      | GMNS |
-|  railway_traffic_mode     | str      | GMNS |
+|  name                     | str      | GMNS |
+|  link_id                  | int      | GMNS |
+|  osm_way_id               | int      | GMNS |
+|  from_node_id             | int      | GMNS |
+|  to_node_id               | int      | GMNS |
+|  link_type_name           | str      | GMNS |
+|  length                   | double   | GMNS |
+|  geometry                 | Geometry | GMNS |
+|  lanes                    | int      | GMNS |
+|  capacity                 | int      | GMNS |
+|  free_speed               | float    | GMNS |
+|  electrified              | str      | Extended |
+|  frequency                | int      | Extended |
+|  highspeed                | bool     | Extended |
+|  maxspeed_designed        | float    | Extended |
+|  passenger_lines          | str      | Extended |
+|  railway_ctcs             | str      | Extended |
+|  railway_traffic_mode     | str      | Extended |
+|  start_date               | str      | Extended |
+|  usage                    | str      | Extended |
+|  voltage                  | float    | Extended |
+|  gauge                    | str      | Extended |
+|  service                  | str      | Extended |
+
 
