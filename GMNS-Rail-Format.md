@@ -8,7 +8,7 @@ To fully utilize open data sources from OSM, OSM2Rail extracts most of fields re
 * node.csv
 
 | Field   | Type | Notes |
-|----|----|----|
+|:----:|:----:|:----:|
 |  name            | str      | GMNS |
 |  node_id         | int      | GMNS |
 |  x_coord         | double   | GMNS |
@@ -23,7 +23,7 @@ To fully utilize open data sources from OSM, OSM2Rail extracts most of fields re
 * link.csv
 
 | Field   | Type | Notes |
-|----|----|----|
+|:----:|:----:|:----:|
 |  name                     | str      | GMNS |
 |  link_id                  | int      | GMNS |
 |  osm_way_id               | int      | GMNS |
@@ -51,7 +51,7 @@ To fully utilize open data sources from OSM, OSM2Rail extracts most of fields re
 * poi.csv
 
 | Field   | Type | Notes |
-|----|----|----|
+|:----:|:----:|:----:|
 |  name        | str      | GMNS |
 |  poi_id      | int      | GMNS |
 |  osm_way_id  | int      | GMNS |
